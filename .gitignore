@@ -1,0 +1,52 @@
+*.iml
+.gradle
+.kotlin
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+
+# Build outputs & packaged binaries (may contain injected API keys)
+/build
+/app/build
+/.build-outputs
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.zip
+
+# Local configuration & secrets
+local.properties
+/local.properties
+.env
+.env.*
+!.env.example
+
+# Keystores & signing credentials
+*.keystore
+*.keystore.base64
+debug.keystore
+debug.keystore.base64
+*.jks
+*.p12
+*.pem
+*.key
+
+# Firebase config (copy google-services.json.example locally if needed)
+google-services.json
+**/google-services.json
+
+# AI Studio internal artifacts & uploaded screenshots
+.aistudio/
+public/assets/aistudio/
+
+# Windows Electron build & runtime artifacts
+windows-app/node_modules/
+windows-app/dist/
+windows-app/runtime/
+todoery-store.json

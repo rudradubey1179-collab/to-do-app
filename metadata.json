@@ -1,0 +1,6 @@
+{
+  "name": "Todoery",
+  "description": "Executive productivity and focus timer ecosystem with rotary chronometer, AI-assisted task planning, and tactile haptic feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
